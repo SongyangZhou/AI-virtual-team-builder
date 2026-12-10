@@ -2,7 +2,7 @@
 
 A Claude Code plugin for designing a team of AI agents in a visual web page and turning it into the files Claude Code runs on.
 
-Say "create a virtual team for this project" in Claude Code (or 创建虚拟团队) and a builder opens in your browser. Lay out the team as an org chart, give each role its duties, tools and permissions, write the requirements, design the workflows that check the work, and set a done condition. Each step writes its files straight into your project. The last step hands you one command that starts the whole team.
+Say "create a virtual team for this project" in Claude Code and a builder opens in your browser. Lay out the team as an org chart, give each role its duties, tools and permissions, write the requirements, design the workflows that check the work, and set a done condition. Each step writes its files straight into your project. The last step hands you one command that starts the whole team.
 
 ![The Team step: an org chart of roles with the role editor open](docs/images/01-team.png)
 
