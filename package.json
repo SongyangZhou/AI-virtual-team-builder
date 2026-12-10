@@ -1,0 +1,6 @@
+{
+  "name": "team-builder",
+  "private": true,
+  "type": "commonjs",
+  "scripts": { "test": "node --test test/*.test.js" }
+}

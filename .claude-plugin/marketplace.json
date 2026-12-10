@@ -1,0 +1,15 @@
+{
+  "name": "team-builder",
+  "owner": {
+    "name": "James Zhou",
+    "url": "https://github.com/SongyangZhou"
+  },
+  "description": "Team Builder plugin for Claude Code",
+  "plugins": [
+    {
+      "name": "team-builder",
+      "source": "./",
+      "description": "Design a Claude Code agent team in a visual web page and generate the project files."
+    }
+  ]
+}

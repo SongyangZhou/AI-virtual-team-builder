@@ -1,0 +1,20 @@
+{
+  "name": "team-builder",
+  "displayName": "Team Builder",
+  "version": "0.4.0",
+  "description": "Design a Claude Code agent team in a visual web page (org chart, roles, tools, permissions, requirements, workflows, skills, goal) and generate the project files.",
+  "author": {
+    "name": "James Zhou",
+    "url": "https://github.com/SongyangZhou"
+  },
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "subagents",
+    "agent-teams",
+    "workflows",
+    "org-chart"
+  ],
+  "homepage": "https://github.com/SongyangZhou/AI-virtual-team-builder",
+  "repository": "https://github.com/SongyangZhou/AI-virtual-team-builder"
+}

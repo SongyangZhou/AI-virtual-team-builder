@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Team Builder</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">◆</span>
+      <div>
+        <div class="brand-name">Team Builder</div>
+        <div class="brand-sub">Design a Claude Code agent team</div>
+      </div>
+    </div>
+    <div class="top-actions">
+      <label class="preset-pick">
+        <span>Preset</span>
+        <select id="preset"></select>
+      </label>
+      <button id="load-preset" type="button">Load preset</button>
+      <span id="project" class="project-badge"></span>
+    </div>
+  </header>
+
+  <nav class="tabs" id="tabs">
+    <button data-tab="org" type="button"><b>1</b> Team <span class="tick"></span></button>
+    <button data-tab="req" type="button"><b>2</b> Requirements <span class="tick"></span></button>
+    <button data-tab="wf" type="button"><b>3</b> Workflow <span class="tick"></span></button>
+    <button data-tab="skills" type="button"><b>4</b> Skills <span class="tick"></span></button>
+    <button data-tab="perm" type="button"><b>5</b> Permissions &amp; goal <span class="tick"></span></button>
+    <button data-tab="run" type="button"><b>6</b> Preview &amp; run <span class="tick"></span> <span id="issues" class="issues"></span></button>
+  </nav>
+
+  <main id="view" class="view"></main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="../lib/generate.js"></script>
+  <script src="presets.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
